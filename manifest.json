@@ -1,0 +1,27 @@
+{
+  "name": "Recipe Box Pro",
+  "short_name": "Recipe",
+  "description": "Save and organize recipes. Works fully offline.",
+  "start_url": "/recipe-box-pro/",
+  "scope": "/recipe-box-pro/",
+  "display": "standalone",
+  "background_color": "#0f0800",
+  "theme_color": "#ef4444",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/recipe-box-pro/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/recipe-box-pro/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
